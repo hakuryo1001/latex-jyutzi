@@ -1,0 +1,11 @@
+% jyutzi-dict.tex — authoritative manual registry for \jyutzi{key}{n}.
+% Append-only \jyutziDefine lines. Load only after jyutzi-core.tex and idc.tex
+% (variants may use \ul, \honzinudge, \honzishrink, etc.).
+
+% Example: toneless slug "but", three variants
+\jyutziDefine{but}{1}{勃}
+\jyutziDefine{but}{2}{撥}
+\jyutziDefine{but}{3}{%
+  \ul{尸}{\honzinudge{-0.2em}{-0.2ex}{\honzishrink[0.8]{勃}}}%
+}
+

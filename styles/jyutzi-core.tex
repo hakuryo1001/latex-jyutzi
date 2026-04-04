@@ -1,0 +1,18 @@
+% jyutzi-core.tex — pure-TeX manual registry lookup (no expl3, no lists).
+% Namespace: \csname jyutzi@<key>@<index>\endcsname
+%
+% Define entries in jyutzi-dict.tex (after idc.tex) via \jyutziDefine{key}{index}{tokens}.
+% Keys should be ASCII slugs (e.g. toneless jyutping: but, gwong).
+
+\newcommand{\jyutziDefine}[3]{%
+  \expandafter\def\csname jyutzi@#1@#2\endcsname{#3}%
+}
+
+% Friendly lookup: missing (key,index) shows a visible marker instead of a hard TeX error.
+\newcommand{\jyutzi}[2]{%
+  \ifcsname jyutzi@#1@#2\endcsname
+    \csname jyutzi@#1@#2\endcsname
+  \else
+    \textbf{[missing: #1/#2]}%
+  \fi
+}
