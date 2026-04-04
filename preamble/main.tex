@@ -1,5 +1,5 @@
 % *-----------------------------------------------------------------------*
-% | Fonts, ruby, jyutcitzi, and common packages (shared with cover)        |
+% | CJK + Jyutcitzi fonts (minimal; see preamble/fonts-and-ruby.tex)       |
 % *-----------------------------------------------------------------------*
 \input{preamble/fonts-and-ruby.tex}
 
@@ -10,7 +10,7 @@
 % Define Chinese numerals for numbers 1-99
 % 〇〡〢 〣 〤 〥 〦 〧 〨 〩 十 〹 〺 卅
 % Include the numerals file
-\input{styles/numerals.tex}
+
 \input{styles/idc.tex}
 
 % Jyutzi manual registry: \jyutzi{key}{n}, \jyutziDefine (dict must follow idc.tex)
@@ -107,13 +107,3 @@
 
 \usepackage{stackengine}
 
-% for laddering
-\usepackage{calc} % Needed for arithmetic in lengths
-% *-----------------------------------------------------------------------*
-% | Separators and formatting                                              |
-% *-----------------------------------------------------------------------*
-
-% Command for centered asterisk separators
-\newcommand{\separator}{\begin{center}* * *\end{center}}
-
-\input{../styles/movie-script.tex}
